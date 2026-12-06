@@ -1,0 +1,12 @@
+{
+  "appId": "com.retro.battlecity1985",
+  "appName": "Battle City 1985",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0d0d10"
+  }
+}

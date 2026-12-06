@@ -1,0 +1,17 @@
+{
+  "name": "battle-city-nes-1985",
+  "version": "1.0.0",
+  "description": "Battle City NES 1985 - Ban Tang Co Dien 4 Nut",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static web assets ready'",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/android": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

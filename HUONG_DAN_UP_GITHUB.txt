@@ -1,0 +1,22 @@
+HUONG DAN UP LEN GITHUB VA BUILD APK (BAN v20 - SPLASH SCREEN & ICON NES)
+==========================================================================
+
+Goi nay gom day du tinh nang moi nhat:
+- Man hinh khoi dong Splash Screen nen toi #0d0d10 co logo Battle City 1985 (www/splash.png)
+- Icon ung dung Android hinh xe tang vang NES 1985 sac net (www/icon.png)
+- 35 man goc Battle City NES 1985 + Chon cua (Stage Select 01-35)
+- Tuong gach vo tung lop mong 4px chuan bang 1985
+- Can xoay 360 do + Nut B/A khong do tre + Nhac nen 8-bit
+- Tu luu va choi tiep van choi 1P (Offline) + Nut Thoat native 3 lop dong app triet de
+- Che do 2 nguoi choi qua Internet (P2P ma phong + Cai dat TURN xuyen 4G/5G)
+
+CACH CAP NHAT LEN GITHUB:
+1. Giai nen BattleCity1985_GitHub_APK_Package-v20-SplashScreen.zip.
+2. Tai de cac file len nhanh main cua repository:
+   - www/index.html, www/manifest.json, www/icon.png, www/splash.png
+   - package.json, package-lock.json, capacitor.config.json
+   - .github/workflows/build-apk.yml (neu dung web GitHub, mo file nay bam nut but chi roi dan de)
+   (Meo: neu ban lo tai splash.png hoac icon.png ra thu muc goc, workflow v20 cung tu gom vao www/)
+
+3. Vao tab Actions -> chon "Build Android APK" -> doi 2-3 phut hien dau tich xanh ->
+   keo xuong muc Artifacts tai "BattleCity1985-Android-APK" -> giai nen lay app-debug.apk.
